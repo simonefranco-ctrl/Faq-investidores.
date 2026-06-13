@@ -1,0 +1,147 @@
+{
+  "page_title": "FAQ — Seazone Investimentos",
+  "brand": "Seazone Investimentos",
+  "title": "Central de dúvidas<br>dos investidores",
+  "subtitle": "Encontre respostas rápidas sobre boletos, pagamentos, ajuste de fluxo, distrato e muito mais.",
+  "search_placeholder": "Buscar dúvida...",
+  "footer": "FAQ Seazone Investimentos — Atualizado em maio de 2026",
+  "stats": [
+    { "n": "3", "label": "Tópicos de<br>boletos" },
+    { "n": "14", "label": "Perguntas<br>respondidas" },
+    { "n": "7", "label": "Categorias<br>cobertas" }
+  ],
+  "contact": {
+    "title": "Fale com a gente",
+    "whatsapp": "+55 48 3618-2853",
+    "email": "ri@seazone.com.br",
+    "hint": "Ou <a href=\"http://wa.me/5548936182853\" target=\"_blank\" style=\"color:rgba(255,255,255,.88);font-weight:650;text-decoration:underline;\">clique aqui</a> para nos contatar pelo WhatsApp.<br><br>Ao entrar em contato, informe seu <strong>nome completo, número da cota e nome do empreendimento</strong>."
+  },
+  "categories": [
+    {
+      "pill": "Boletos",
+      "section": "Boletos",
+      "questions": [
+        {
+          "q": "Não recebi o boleto do mês. O que faço?",
+          "search": "não recebi boleto email reenvio",
+          "badge": "Boletos",
+          "answer_html": "Os boletos são enviados por e-mail <strong>sempre após o dia 10 de cada mês</strong>. Verifique sua caixa de <strong>Spam</strong> ou <strong>Lixo Eletrônico</strong> — o e-mail pode ter sido filtrado automaticamente.<br><br>Se não encontrar, acione nosso atendimento para reenvio por e-mail ou WhatsApp. Faça isso <strong>antes do vencimento</strong> para evitar acréscimos."
+        },
+        {
+          "q": "Meu boleto venceu. Posso pagar o mesmo documento?",
+          "search": "boleto venceu pagar mesmo documento vencido juros",
+          "badge": "Boletos",
+          "answer_html": "<strong>Sim.</strong> O boleto vencido continua válido para pagamento na sua rede bancária — os juros e multa são calculados automaticamente no ato do pagamento.<br><br>Em alguns casos, pagamentos com boleto muito vencido podem ser estornados automaticamente pelo banco. Se isso ocorrer, entre em contato para emissão de novo boleto. Como alternativa, podemos calcular o valor atualizado e disponibilizar pagamento via <strong>Pix ou transferência</strong>."
+        },
+        {
+          "q": "Por que há juros e multa no meu boleto? É possível isenção?",
+          "search": "juros multa boleto isenção vencimento contrato",
+          "badge": "Boletos",
+          "answer_html": "Após o vencimento, juros e multas são atualizados automaticamente <strong>conforme previsto em contrato</strong>. Não é possível solicitar isenção.<br><br>A análise de exceção é realizada pelo financeiro <strong>apenas em casos de divergência no sistema</strong> em que os boletos não foram enviados até a data de vencimento."
+        }
+      ]
+    },
+    {
+      "pill": "Pagamentos",
+      "section": "Pagamentos & baixas",
+      "questions": [
+        {
+          "q": "Preciso enviar comprovante toda vez que pago um boleto?",
+          "search": "comprovante pagamento boleto enviar necessário baixa automática",
+          "badge": "Pagamentos",
+          "answer_html": "<strong>Não há necessidade de enviar o comprovante</strong> caso o pagamento tenha sido realizado normalmente através do boleto bancário que encaminhamos. O sistema bancário faz a compensação e a baixa automática em nosso sistema.<br><br>O envio do comprovante só será necessário em duas exceções:<br><br>\n          <ol>\n            <li><strong>Solicitação do nosso time:</strong> se, por algum motivo técnico, não for possível identificar a compensação automática da parcela vigente, nosso time entrará em contato com você para solicitar o comprovante para que possamos direcionar ao financeiro e solicitar a localização e baixa dessa parcela.</li>\n            <li><strong>Pagamento via Transferência ou Pix:</strong> Se você optar por pagar via transferência bancária ou Pix, é imprescindível nos enviar o comprovante imediatamente. Sem isso, o financeiro não conseguirá identificar de quem é o pagamento para realizar a baixa corretamente, onde a parcela poderá permanecer em aberto e gerar cobranças futuras.</li>\n          </ol>"
+        },
+        {
+          "q": "Meu pagamento foi estornado pelo banco. O que aconteceu?",
+          "search": "pagamento estornado banco devolvido boleto vencido",
+          "badge": "Pagamentos",
+          "answer_html": "Isso pode ocorrer quando o pagamento é feito com boleto vencido — o banco estorna automaticamente. <strong>Não tente pagar o boleto original novamente.</strong> Entre em contato para que nossa equipe possa te orientar nas opções para realizar esse pagamento novamente."
+        }
+      ]
+    },
+    {
+      "pill": "Ajuste de fluxo",
+      "section": "Ajuste de fluxo",
+      "questions": [
+        {
+          "q": "Posso solicitar ajuste no meu fluxo de pagamentos?",
+          "search": "ajuste fluxo pagamento solicitar renegociação parcelas",
+          "badge": "Ajuste de fluxo",
+          "answer_html": "Sim, mas o ajuste de fluxo é tratado como <strong>exceção — não como regra</strong>. Toda solicitação passa por análise de viabilidade financeira. A aprovação depende de um critério fundamental: o ajuste não pode impactar a obra nem prejudicar os demais investidores do empreendimento."
+        },
+        {
+          "q": "Quais são os pré-requisitos para solicitar o ajuste?",
+          "search": "pré-requisitos ajuste fluxo elegibilidade balão reforço parcela atraso",
+          "badge": "Ajuste de fluxo",
+          "answer_html": "Todos os três critérios devem ser atendidos simultaneamente:<br><br>\n          <ol>\n            <li>Não ter nenhuma parcela em atraso na data do pedido.</li>\n            <li>Já ter quitado o <strong>primeiro reforço (balão)</strong> previsto no cronograma do contrato.</li>\n            <li>Não ter histórico recente excessivo de alterações — investidores com ajustes anteriores pode não ser possível solicitar uma nova análise.</li>\n          </ol>"
+        },
+        {
+          "q": "Como formalizo o pedido de ajuste?",
+          "search": "como solicitar ajuste fluxo proposta parcelas datas condições",
+          "badge": "Ajuste de fluxo",
+          "answer_html": "Informe ao nosso atendimento: <strong>quais parcelas específicas</strong> deseja ajustar e sua <strong>proposta detalhada</strong> com as novas condições e datas sugeridas.\n          <div class=\"alert-box\">⚠️ O envio da proposta não garante a aprovação. Nossa equipe analisará junto ao financeiro e retornará com uma posição.</div>"
+        }
+      ]
+    },
+    {
+      "pill": "Distrato",
+      "section": "Distrato & rescisão",
+      "questions": [
+        {
+          "q": "Como funciona o processo de distrato?",
+          "search": "distrato rescisão contrato processo etapas penalidades multa",
+          "badge": "Distrato",
+          "answer_html": "Em caso de <strong>distrato bilateral por solicitação voluntária</strong> do investidor, o processo é conduzido em 4 etapas:<br><br>\n          <ol>\n            <li><strong>Cálculo do reembolso</strong> pelo time financeiro.</li>\n            <li><strong>Aplicação das penalidades contratuais:</strong>\n              <ul>\n                <li>25% de multa rescisória sobre os valores pagos;</li>\n                <li>6% de honorários de prospecção sobre o valor total da cota.</li>\n              </ul>\n            </li>\n            <li><strong>Envio do demonstrativo</strong> para ciência e concordância do investidor.</li>\n            <li><strong>Assinatura do Termo de Distrato</strong> pelo jurídico — realizada somente após a concordância formal.</li>\n          </ol><br>Já nos casos de <strong>distrato unilateral por inadimplência</strong>, após o período de atraso e envio da notificação extrajudicial, não havendo a regularização das parcelas em aberto dentro do prazo informado na notificação, poderá ser iniciado o processo de rescisão contratual por inadimplência. Nesses casos, também são aplicadas as mesmas penalidades contratuais:\n          <ul>\n            <li>25% de multa rescisória sobre os valores pagos;</li>\n            <li>6% de honorários de prospecção sobre o valor total da cota.</li>\n          </ul>"
+        },
+        {
+          "q": "Posso desistir do distrato após ver o demonstrativo?",
+          "search": "desistir distrato demonstrativo termo assinatura concordância",
+          "badge": "Distrato",
+          "answer_html": "Sim. Em casos de <strong>distrato bilateral por solicitação voluntária</strong>, a formalização só ocorre após sua concordância e assinatura do Termo de Distrato. Até esse momento, o contrato original permanece válido e você pode desistir do processo sem penalidades adicionais."
+        }
+      ]
+    },
+    {
+      "pill": "Inadimplência",
+      "section": "Inadimplência",
+      "questions": [
+        {
+          "q": "Estou com parcelas em atraso, como faço para regularizar?",
+          "search": "parcelas em atraso regularizar pagamento pix transferência boleto reenvio valores atualizados",
+          "badge": "Inadimplência",
+          "answer_html": "Entre em contato com nosso time através dos canais de atendimento, para que possamos te passar os <strong>valores atualizados</strong> e as opções para realizar o pagamento, que pode ser por <strong>Pix ou transferência bancária</strong>. Se houver a necessidade do reenvio do boleto, podemos solicitar ao nosso financeiro."
+        },
+        {
+          "q": "Recebi uma notificação de inadimplência. O que faço?",
+          "search": "notificação inadimplência atraso cobrança regularizar jurídico",
+          "badge": "Inadimplência",
+          "answer_html": "Entre em contato <strong>imediatamente</strong> para regularizar a situação. O processo de cobrança é progressivo:<br><br>\n          <ol>\n            <li>Comunicação de cobrança</li>\n            <li>Notificação formal</li>\n            <li>Encaminhamento jurídico para andamento do processo do distrato</li>\n          </ol><br>Regularizar antes do encaminhamento jurídico evita custos adicionais."
+        }
+      ]
+    },
+    {
+      "pill": "Cessão",
+      "section": "Cessão de titularidade",
+      "questions": [
+        {
+          "q": "Posso transferir minha cota para outra pessoa?",
+          "search": "transferir cota cessão titularidade outra pessoa documentação jurídico",
+          "badge": "Cessão",
+          "answer_html": "Sim, é possível realizar a <strong>cessão de titularidade</strong>. O processo envolve documentação específica e análise jurídica. Entre em contato com nosso atendimento para iniciar o processo e receber as orientações completas."
+        }
+      ]
+    },
+    {
+      "pill": "Documentação",
+      "section": "Assinaturas & documentação",
+      "questions": [
+        {
+          "q": "Como funciona a assinatura dos documentos?",
+          "search": "assinatura documentos contratos digital firma reconhecida",
+          "badge": "Documentação",
+          "answer_html": "Os documentos são enviados por e-mail para <strong>assinatura digital via ClickSign</strong>. Caso não localize o e-mail, verifique sua caixa de <strong>Spam</strong> ou <strong>Lixo Eletrônico</strong>. Se ainda assim não encontrar, entre em contato com nosso atendimento para que possamos orientá-lo da melhor forma."
+        }
+      ]
+    }
+  ]
+}
